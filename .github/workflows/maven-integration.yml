@@ -1,6 +1,8 @@
 name: Maven integration flow
 
-on: push
+on:
+  push:
+  workflow_dispatch: 
 
 jobs:
   job-2:
