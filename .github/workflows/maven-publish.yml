@@ -1,0 +1,10 @@
+name: Springcart Deployment
+'on': push
+jobs:
+  Job-1:
+    runs-on: ubuntu-latest
+  steps:
+    - name: Welcome
+      run: echo "Welcome to CI/CD learning"
+    - name: Good bye
+      run: echo "Good bye to github action"
