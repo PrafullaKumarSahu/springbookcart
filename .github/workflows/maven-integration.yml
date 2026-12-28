@@ -1,0 +1,15 @@
+name: Maven integration flow
+
+on: push
+
+jobs:
+  job-2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "First step"
+        run: echo "First step"
+  job-3:
+     runs-on: ubuntu-latest
+     steps:
+       - name: "Last step"
+         run: echo "Last step"
