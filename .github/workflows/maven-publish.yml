@@ -1,6 +1,6 @@
 name: Springcart Deployment
 
-on: push
+on: workflow_dispatch
 
 jobs:
   Job-1:
